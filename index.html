@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mila Stone — Art director & 3D artist</title>
+<meta name="claude:search" content="A dark, animated portfolio site for a fictional art director and 3D artist. The home page is an orbiting cluster of circular project bubbles with a counting loader, hover focus, discipline filters and a full-screen menu; inner pages cover a work index, project case studies, an about page and a contact form. All artwork is drawn procedurally in the browser. A hand-coded rebuild of a Framer portfolio template.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"><div class="g1"></div><div class="g2"></div></div>
+<div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+  <span class="lbl"><span>Menu</span><span>Close</span></span>
+  <span class="ico"><i></i><i></i></span>
+</button>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <a class="logo" href="#home">Mila Stone</a>
+  <nav aria-label="Main">
+    <a href="#work" style="--row:0"><span class="n">[01]</span><span class="roll" data-roll>Work</span></a>
+    <a href="#about" style="--row:1"><span class="n">[02]</span><span class="roll" data-roll>About</span></a>
+    <a href="#contact" style="--row:2"><span class="n">[03]</span><span class="roll" data-roll>Contact</span></a>
+  </nav>
+  <div class="side">
+    <div class="label"><i class="sq dim"></i>Contact</div>
+    <a class="mail ul" href="mailto:hello@milastone.studio">hello@milastone.studio</a>
+    <div class="muted" style="font-size:12px">+45 31 22 08 14</div>
+    <div class="cols">
+      <div><div class="label"><i class="sq dim"></i>Social</div>
+        <a class="ul" href="https://instagram.com" target="_blank" rel="noopener">Instagram</a><a class="ul" href="https://behance.net" target="_blank" rel="noopener">Behance</a><a class="ul" href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a><a class="ul" href="https://are.na" target="_blank" rel="noopener">Are.na</a></div>
+      <div><div class="label"><i class="sq dim"></i>Availability</div><span>Booking from</span><span>February 2027</span></div>
+    </div>
+  </div>
+  <div class="foot"><span>© 2026 Mila Stone</span><span>Art direction &amp; 3D, Copenhagen</span></div>
+</div>
+
+<main id="view"></main>
+
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
